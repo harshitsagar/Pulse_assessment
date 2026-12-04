@@ -1,4 +1,12 @@
-# Project exclude paths
-/.gradle/
-/app/build/
-/build/
+# Gradle & Android
+.gradle/
+app/build/
+build/
+*.iml
+.idea/
+local.properties
+
+# Backend & Node
+backend/node_modules/
+backend/dist/
+.env
